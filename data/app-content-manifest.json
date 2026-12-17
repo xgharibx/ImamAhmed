@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "ce071c180ec568e93b4494befa177bf086c21bbd5db26998b2d3ef9a937925bc",
+  "revision": "7a8e15ced77fc71c2271f7daa278758783cd006b5bbc5bda5eae51c1d9bc8edd",
   "resources": [
     {
       "key": "/about.css",
@@ -404,15 +404,15 @@
     {
       "key": "/data/khutab_written.json",
       "path": "data/khutab_written.json",
-      "sha256": "4859a8b933f03466cd2d75a8f3371a28b70c6586068fc9724345d0ff9143e91c",
-      "size": 2153611,
+      "sha256": "574834617fb7bf75548c5d7efd7fad2ac79e6d2d4544706541106a2f20e5fc7b",
+      "size": 2202672,
       "mime": "application/json"
     },
     {
       "key": "/data/khutab_written_index.json",
       "path": "data/khutab_written_index.json",
-      "sha256": "1db2dc06e6fda52303cc48d08786a4608acf375c87f2d0cf19b36b61b7883717",
-      "size": 60395,
+      "sha256": "70690d5712d8751dce55eda53d0ce23a3a72b7aab672b371f49df5232e8f0f5d",
+      "size": 61506,
       "mime": "application/json"
     },
     {
@@ -453,8 +453,8 @@
     {
       "key": "/data/share-image-usage.json",
       "path": "data/share-image-usage.json",
-      "sha256": "34722a3b1dc275472822030de4833d4c39ec6c249fc182ca463b866d6f640bfa",
-      "size": 7190,
+      "sha256": "4e740668545190bdead9ed35e794b8b88a5331956ce853f66478035b349c000b",
+      "size": 7252,
       "mime": "application/json"
     },
     {
@@ -1043,6 +1043,13 @@
       "path": "khutab/k-20261211-bg9jywwtmjay.html",
       "sha256": "4ded5d9fdd4082ec71b7172678ca659fe0fe6b6eaa17edfccad810ebacf626f5",
       "size": 7435,
+      "mime": "text/html"
+    },
+    {
+      "key": "/khutab/k-20261218-bg9jywwtmjay.html",
+      "path": "khutab/k-20261218-bg9jywwtmjay.html",
+      "sha256": "031a737f57d0afceacacdc9fbca63aa2b0899e16c968362d2c698926a5fcf869",
+      "size": 7043,
       "mime": "text/html"
     },
     {
